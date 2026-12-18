@@ -7,7 +7,7 @@ No contiene datos personales: nada de git, GitHub ni rutas de usuario.
 ## Uso
 
 ```powershell
-git clone <url-del-repo> terminal-setup
+git clone https://github.com/Diegogp95/terminal-setup.git
 cd terminal-setup
 Set-ExecutionPolicy RemoteSigned -Scope CurrentUser   # si los scripts están bloqueados
 .\bootstrap.ps1
